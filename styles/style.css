@@ -1,0 +1,17 @@
+.container {
+    border: 2px solid salmon;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.box{
+    border: 2px dashed teal;
+    background-color: lightyellow;
+    width: 50px;
+    height: 50px;
+    margin: 2px;
+}
